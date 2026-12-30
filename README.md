@@ -1,5 +1,6 @@
-#collegeMangeMentSystem
+## CollegeManagementSystem
 
-mahavir hello
-atul khadse
-youraj hello
+#Atul Khadse
+#Anand Khadse
+#Ajay Dombale
+#Sachin Ganjare
