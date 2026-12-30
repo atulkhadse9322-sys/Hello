@@ -1,5 +1,5 @@
 #collegeMangeMentSystem
 
-*mahavir hello
-*atul khadse
-*youraj hello
+mahavir hello
+atul khadse
+youraj hello
